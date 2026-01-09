@@ -12,3 +12,11 @@ function handleCallback(code) {
 }
 
 module.exports = { initGoogleAuth, handleCallback };
+
+// Social login buttons
+function renderLoginButtons() {
+    return `
+        <button onclick="loginWithGoogle()">Login with Google</button>
+        <button onclick="loginWithGithub()">Login with GitHub</button>
+    `;
+}
